@@ -1,0 +1,252 @@
+{
+  "trained_at": "2026-12-26T03:52:53.417391+00:00",
+  "sklearn_version": "1.9.1",
+  "dataset": {
+    "rows_after_cleaning": 4031,
+    "matches": 45,
+    "train_rows": 3219,
+    "test_rows": 812,
+    "split_strategy": "group-by-match",
+    "test_size": 0.2,
+    "random_state": 42
+  },
+  "features": [
+    "batting_team",
+    "bowling_team",
+    "runs",
+    "wickets",
+    "overs",
+    "runs_last_5",
+    "wickets_last_5"
+  ],
+  "teams": [
+    "Chennai Super Kings",
+    "Delhi Daredevils",
+    "Kings XI Punjab",
+    "Kolkata Knight Riders",
+    "Mumbai Indians",
+    "Rajasthan Royals",
+    "Royal Challengers Bangalore",
+    "Sunrisers Hyderabad"
+  ],
+  "models": [
+    {
+      "model": "Decision Tree",
+      "r2": -2.463046015695706,
+      "mae": 35.998768472906406,
+      "mse": 1691.7278325123152,
+      "rmse": 41.13061916033255,
+      "train_r2": 1.0,
+      "fit_seconds": 0.02
+    },
+    {
+      "model": "Linear Regression",
+      "r2": -0.4533662955459281,
+      "mae": 22.194372656879302,
+      "mse": 709.9819643939751,
+      "rmse": 26.64548675468277,
+      "train_r2": 0.7156760230651104,
+      "fit_seconds": 0.01
+    },
+    {
+      "model": "Random Forest",
+      "r2": -1.4689002064004546,
+      "mae": 29.092353295149476,
+      "mse": 1206.079034449091,
+      "rmse": 34.728648612479745,
+      "train_r2": 0.9979339750497099,
+      "fit_seconds": 0.22
+    },
+    {
+      "model": "Lasso Regression",
+      "r2": 0.44128609427887977,
+      "mae": 13.793573724977415,
+      "mse": 272.9365594439545,
+      "rmse": 16.520791731752883,
+      "train_r2": 0.6214046795914003,
+      "fit_seconds": 0.06
+    },
+    {
+      "model": "Support Vector Regression",
+      "r2": -0.6836931400584936,
+      "mae": 25.168548231952606,
+      "mse": 822.4986135146091,
+      "rmse": 28.67923662712467,
+      "train_r2": 0.995725464057207,
+      "fit_seconds": 0.12
+    },
+    {
+      "model": "Neural Network (MLP)",
+      "r2": -2.290294612502476,
+      "mae": 35.2575716167638,
+      "mse": 1607.3372828161882,
+      "rmse": 40.09161112771833,
+      "train_r2": 0.9931147314481789,
+      "fit_seconds": 3.97
+    }
+  ],
+  "best_model_by_r2": "Lasso Regression",
+  "deployed_model": "Random Forest",
+  "random_forest_params": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "criterion": "squared_error",
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 150,
+    "n_jobs": -1,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "feature_importance": [
+    {
+      "feature": "runs_last_5",
+      "importance": 0.27199486674809525
+    },
+    {
+      "feature": "wickets",
+      "importance": 0.1875578227462508
+    },
+    {
+      "feature": "runs",
+      "importance": 0.15040489697382883
+    },
+    {
+      "feature": "Batting: Royal Challengers Bangalore",
+      "importance": 0.05818592125144635
+    },
+    {
+      "feature": "Bowling: Kolkata Knight Riders",
+      "importance": 0.0561594204222062
+    },
+    {
+      "feature": "Batting: Chennai Super Kings",
+      "importance": 0.04734604983075066
+    },
+    {
+      "feature": "Batting: Rajasthan Royals",
+      "importance": 0.04038639075184078
+    },
+    {
+      "feature": "Bowling: Delhi Daredevils",
+      "importance": 0.02929819393797684
+    },
+    {
+      "feature": "Bowling: Sunrisers Hyderabad",
+      "importance": 0.02142748495284576
+    },
+    {
+      "feature": "Batting: Kolkata Knight Riders",
+      "importance": 0.020780293065902608
+    },
+    {
+      "feature": "Bowling: Royal Challengers Bangalore",
+      "importance": 0.020734530605613782
+    },
+    {
+      "feature": "Bowling: Mumbai Indians",
+      "importance": 0.016335493058175495
+    },
+    {
+      "feature": "Batting: Mumbai Indians",
+      "importance": 0.01590301192906442
+    },
+    {
+      "feature": "wickets_last_5",
+      "importance": 0.01289985948441771
+    },
+    {
+      "feature": "Batting: Kings XI Punjab",
+      "importance": 0.011835909828484531
+    },
+    {
+      "feature": "overs",
+      "importance": 0.011343022945557836
+    },
+    {
+      "feature": "Bowling: Chennai Super Kings",
+      "importance": 0.008402580042877908
+    },
+    {
+      "feature": "Bowling: Rajasthan Royals",
+      "importance": 0.008233625771091572
+    },
+    {
+      "feature": "Bowling: Kings XI Punjab",
+      "importance": 0.00560480960802988
+    },
+    {
+      "feature": "Batting: Delhi Daredevils",
+      "importance": 0.004808746878319263
+    },
+    {
+      "feature": "Batting: Sunrisers Hyderabad",
+      "importance": 0.0003570691672235258
+    }
+  ],
+  "feature_importance_grouped": [
+    {
+      "feature": "runs_last_5",
+      "importance": 0.27199486674809525
+    },
+    {
+      "feature": "Batting team",
+      "importance": 0.19960339270303215
+    },
+    {
+      "feature": "wickets",
+      "importance": 0.1875578227462508
+    },
+    {
+      "feature": "Bowling team",
+      "importance": 0.16619613839881744
+    },
+    {
+      "feature": "runs",
+      "importance": 0.15040489697382883
+    },
+    {
+      "feature": "wickets_last_5",
+      "importance": 0.01289985948441771
+    },
+    {
+      "feature": "overs",
+      "importance": 0.011343022945557836
+    }
+  ],
+  "rmse_by_over_bucket": [
+    {
+      "bucket": "5-10",
+      "n": 270,
+      "mae": 39.87704162257495,
+      "rmse": 42.49368245571808
+    },
+    {
+      "bucket": "10-15",
+      "n": 270,
+      "mae": 25.172912757201647,
+      "rmse": 31.50686094850373
+    },
+    {
+      "bucket": "15-20",
+      "n": 272,
+      "mae": 22.277585268829753,
+      "rmse": 28.6824292515963
+    }
+  ],
+  "residual_rmse": 34.728648612479745,
+  "target_stats": {
+    "mean": 171.35202183081122,
+    "min": 68.0,
+    "max": 222.0
+  }
+}

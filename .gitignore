@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/ipl_app.db
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+.pytest_cache/
